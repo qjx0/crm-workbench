@@ -1,0 +1,13 @@
+{
+  "name": "thor-crm-workbench",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "多人在线 CRM 工作台（数据源=飞书多维表格【雷神科技CRM】，实时读写，服务端角色鉴权）",
+  "engines": { "node": ">=22" },
+  "scripts": { "start": "node server.js" },
+  "dependencies": {
+    "express": "^4.19.2",
+    "cookie-parser": "^1.4.6"
+  }
+}

@@ -1,0 +1,29 @@
+services:
+  - type: web
+    name: thor-crm-workbench
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    healthCheckPath: /health
+    envVars:
+      - key: FEISHU_APP_ID
+        sync: false
+      - key: FEISHU_APP_SECRET
+        sync: false
+      - key: APP_BASE_URL
+        sync: false
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: OWNER_OPEN_ID
+        sync: false
+      - key: FEISHU_BASE_TOKEN
+        value: JMoCboCeLaEn9nsvO73cMcMOn2e
+      - key: TABLE_TEAM
+        value: tbl6UJJBTjwuYnzD
+      - key: TABLE_CUSTOMER
+        value: tblfLImJFrShkqkx
+      - key: TABLE_FOLLOWUP
+        value: tblIjywSMsoPNdzN
+      - key: TABLE_COLLECTION
+        value: tblZDjdkeJoX721z
